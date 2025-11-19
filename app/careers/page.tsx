@@ -141,33 +141,65 @@ export default function CareersPage() {
       <Header />
       <CareersHero />
       
-      <div className="max-w-7xl mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
-          <div>
+      {/* Job Listings Container: Background #f2f2f2, Padding 64px × 112px, Max Width 1280px, Column Gap 80px */}
+      <div 
+        className="max-w-7xl mx-auto"
+        style={{
+          backgroundColor: '#f2f2f2',
+          padding: '112px 64px',
+        }}
+      >
+        <div className="flex gap-20">
+          {/* Left Sidebar - Filters (288px fixed width) */}
+          <div style={{ width: '288px', flexShrink: 0 }}>
             <JobFilters
               filters={filters}
               setFilters={setFilters}
               onClearFilters={handleClearFilters}
               setCurrentPage={setCurrentPage}
+              totalJobs={allJobs.length}
+              filteredCount={filteredJobs.length}
             />
           </div>
 
-          <div className="lg:col-span-3">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* Right Column - Job Cards Grid: 2 columns, 48px gap, 440px card width */}
+          <div className="flex-1">
+            <div className="job-cards-grid">
               {paginatedJobs.map((job) => (
                 <JobCard key={job.id} job={job} />
               ))}
             </div>
 
             {paginatedJobs.length === 0 && (
-              <div className="text-center py-12">
-                <p className="text-gray-500">No jobs found matching your filters.</p>
+              <div 
+                style={{
+                  textAlign: 'center',
+                  padding: '48px 0',
+                }}
+              >
+                <p 
+                  style={{
+                    fontSize: '16px',
+                    fontFamily: 'Roboto, sans-serif',
+                    color: '#666666',
+                  }}
+                >
+                  No jobs found matching your filters.
+                </p>
               </div>
             )}
 
-            {/* Pagination */}
+            {/* Pagination: Horizontal flex, center aligned */}
             {totalPages > 1 && (
-              <div className="flex justify-center items-center gap-2 mt-8">
+              <div 
+                style={{
+                  display: 'flex',
+                  justifyContent: 'center',
+                  alignItems: 'center',
+                  gap: '8px',
+                  marginTop: '48px',
+                }}
+              >
                 {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
                   <button
                     key={page}
@@ -175,11 +207,26 @@ export default function CareersPage() {
                       setCurrentPage(page);
                       window.scrollTo(0, 0);
                     }}
-                    className={`w-8 h-8 rounded flex items-center justify-center ${
-                      currentPage === page
-                        ? 'bg-blue-600 text-white'
-                        : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-                    }`}
+                    style={{
+                      padding: '12px',
+                      borderRadius: '4px',
+                      fontSize: '16px',
+                      fontFamily: 'Roboto, sans-serif',
+                      fontWeight: currentPage === page ? 700 : 400,
+                      color: currentPage === page ? '#ffffff' : '#000000',
+                      backgroundColor: currentPage === page ? '#2e6cbc' : 'transparent',
+                      border: 'none',
+                      cursor: 'pointer',
+                      transition: 'all 0.2s',
+                    }}
+                    onMouseEnter={(e) => {
+                      if (currentPage !== page) {
+                        e.currentTarget.style.opacity = '0.7';
+                      }
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.opacity = '1';
+                    }}
                   >
                     {page}
                   </button>

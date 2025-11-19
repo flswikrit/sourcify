@@ -181,7 +181,8 @@ export default function Header() {
           </Link>
           
           {/* Call Us Button */}
-          <button 
+          <a 
+            href="tel:0426402487"
             className="flex items-center text-white rounded-[10px] hover:opacity-90 transition-opacity"
             style={{
               backgroundColor: '#2e6cbc',
@@ -195,11 +196,12 @@ export default function Header() {
               fontWeight: 700,
               lineHeight: '1.5',
               color: '#f9f9f9',
+              textDecoration: 'none',
             }}
           >
 <PhoneIcon className="w-5 h-5 text-white" />
-Call Us
-          </button>
+Call Us?
+          </a>
         </nav>
 
         {/* Mobile Menu Button */}
@@ -257,13 +259,15 @@ Call Us
               </Link>
             </div>
             <div className="pt-4 border-t">
-              <button 
+              <a 
+                href="tel:0426402487"
                 className="w-full bg-[#2E6CBC] text-white px-6 py-3 rounded-[10px] font-semibold hover:bg-blue-700 flex items-center justify-center gap-2"
                 onClick={() => setIsMobileMenuOpen(false)}
+                style={{ textDecoration: 'none' }}
               >
                 <Phone size={20} />
-                Call Us
-              </button>
+                Call Us?
+              </a>
             </div>
           </div>
         </div>

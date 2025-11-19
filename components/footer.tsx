@@ -61,9 +61,21 @@ export default function Footer() {
                 fontWeight: 400,
                 lineHeight: '1.5',
                 color: '#f9f9f9',
+                marginBottom: '16px',
               }}
             >
-              Are you looking for your next career opportunity? Look no further than Sourcify! We work with top companies around the world to connect them with top talent like you.
+              Ready to take the next step in your career?
+            </p>
+            <p 
+              style={{
+                fontFamily: 'Roboto, sans-serif',
+                fontSize: '16px',
+                fontWeight: 400,
+                lineHeight: '1.5',
+                color: '#f9f9f9',
+              }}
+            >
+              Sourcify is here to help. We partner with leading companies across the globe to connect exceptional talent just like you with exciting new opportunities. Let's find your perfect fit.
             </p>
           </div>
           
@@ -107,12 +119,12 @@ export default function Footer() {
                       paddingBottom: '8px',
                     }}
                   >
-                    Business Plan
+                    On-demand talent sourcing
                   </Link>
                 </li>
                 <li>
                   <Link 
-                    href="/services?service=lmt" 
+                    href="/services" 
                     className="hover:opacity-80 transition-opacity"
                     style={{
                       fontFamily: 'Roboto, sans-serif',
@@ -124,12 +136,12 @@ export default function Footer() {
                       paddingBottom: '8px',
                     }}
                   >
-                    Labour Marketing Test
+                    Niche Sector Sourcing
                   </Link>
                 </li>
                 <li>
                   <Link 
-                    href="/services?service=migration" 
+                    href="/services" 
                     className="hover:opacity-80 transition-opacity"
                     style={{
                       fontFamily: 'Roboto, sans-serif',
@@ -141,12 +153,12 @@ export default function Footer() {
                       paddingBottom: '8px',
                     }}
                   >
-                    Migration Law Report
+                    Labour Market Testing (LMT)
                   </Link>
                 </li>
                 <li>
                   <Link 
-                    href="/services?service=labour-agreements" 
+                    href="/services" 
                     className="hover:opacity-80 transition-opacity"
                     style={{
                       fontFamily: 'Roboto, sans-serif',
@@ -158,7 +170,24 @@ export default function Footer() {
                       paddingBottom: '8px',
                     }}
                   >
-                    Labour Agreements
+                    Corporate Visa Compliance Solutions
+                  </Link>
+                </li>
+                <li>
+                  <Link 
+                    href="/services" 
+                    className="hover:opacity-80 transition-opacity"
+                    style={{
+                      fontFamily: 'Roboto, sans-serif',
+                      fontSize: '14px',
+                      fontWeight: 400,
+                      lineHeight: '1.5',
+                      color: '#f9f9f9',
+                      paddingTop: '8px',
+                      paddingBottom: '8px',
+                    }}
+                  >
+                    Education Advice
                   </Link>
                 </li>
               </ul>
@@ -346,7 +375,7 @@ export default function Footer() {
                       color: '#f9f9f9',
                     }}
                   >
-                    PHN St, Sydney, Australia, 2000
+                    Pitt St. Sydney, Australia, 2000
                   </span>
                 </li>
               </ul>
@@ -394,7 +423,7 @@ export default function Footer() {
                 color: '#f9f9f9',
               }}
             >
-              Sourcify acknowledges the Traditional Owners of the lands and waters on which we live and work. We pay respect to Elders past and present as the custodians of the world's oldest continuing cultures.
+              Sourcify acknowledges the Traditional Owners of the lands and waters on which we live and work. We pay respect to elders' past and present as the custodians of the world's oldest continuing cultures.
             </p>
           </div>
           
@@ -414,7 +443,7 @@ export default function Footer() {
                 color: '#f9f9f9',
               }}
             >
-              Copyright © 2025 Sourcify. All Rights Reserved | Powered by Flowzi
+              Copyright © 2025 Sourcify, All Rights Reserved | Powered by Flowzi
             </p>
             <div 
               className="flex"

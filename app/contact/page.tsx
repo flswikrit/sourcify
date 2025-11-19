@@ -295,7 +295,7 @@ export default function ContactPage() {
                   name="name"
                   value={formData.name}
                   onChange={handleChange}
-                  placeholder="Enter Your Full Name"
+                  placeholder="Enter your name"
                   className="focus:outline-none"
                   style={{
                     width: '100%',
@@ -333,7 +333,7 @@ export default function ContactPage() {
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
-                    placeholder="Enter Your Email"
+                    placeholder="Enter your email"
                     className="focus:outline-none"
                     style={{
                       width: '100%',
@@ -397,7 +397,7 @@ export default function ContactPage() {
                     name="countryCode"
                     value={formData.countryCode}
                     onChange={handleChange}
-                    placeholder="Enter Your Code"
+                    placeholder="Enter your code"
                     className="focus:outline-none"
                     style={{
                       width: '100%',
@@ -439,7 +439,7 @@ export default function ContactPage() {
                     name="phoneNumber"
                     value={formData.phoneNumber}
                     onChange={handleChange}
-                    placeholder="Enter Your Number"
+                    placeholder="Enter your number"
                     className="focus:outline-none"
                     style={{
                       width: '100%',
@@ -476,7 +476,7 @@ export default function ContactPage() {
                   name="message"
                   value={formData.message}
                   onChange={handleChange}
-                  placeholder="Type your message..."
+                  placeholder="Enter your message"
                   className="focus:outline-none resize-none"
                   style={{
                     width: '100%',

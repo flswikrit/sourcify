@@ -124,3 +124,71 @@
   color: #f9f9f9;
   transition: color 0.3s ease;
 }
+
+/* Range input slider styling - Hide native thumbs completely */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 0;
+  height: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 0;
+  height: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 4px;
+  background: transparent;
+  border-radius: 2px;
+}
+
+input[type="range"]::-moz-range-track {
+  width: 100%;
+  height: 4px;
+  background: transparent;
+  border-radius: 2px;
+}
+
+/* Hide IE/Edge range thumb */
+input[type="range"]::-ms-thumb {
+  width: 0;
+  height: 0;
+  background: transparent;
+  border: none;
+}
+
+input[type="range"]::-ms-track {
+  background: transparent;
+  border: none;
+  color: transparent;
+}
+
+/* Job Cards Grid - Responsive */
+.job-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 440px);
+  gap: 48px;
+  justify-content: flex-start;
+}
+
+@media (max-width: 1200px) {
+  .job-cards-grid {
+    grid-template-columns: 440px;
+    justify-content: center;
+  }
+}

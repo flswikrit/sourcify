@@ -97,20 +97,10 @@ export default function Testimonials() {
                 fontWeight: 400,
                 lineHeight: '1.5',
                 color: '#0f1115',
-                marginBottom: '0px',
+                margin: 0,
               }}
             >
-              Whether you're a small startup or a multinational corporation, let us be
-            </p>
-            <p 
-              style={{
-                fontFamily: 'Roboto, sans-serif',
-                fontSize: '18px',
-                fontWeight: 400,
-                lineHeight: '1.5',
-                color: '#0f1115',
-              }}
-            >
+              Whether you're a small startup or a multinational corporation, let us be<br />
               your trusted advisor on the path to success.
             </p>
           </div>

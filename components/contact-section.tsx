@@ -95,7 +95,7 @@ export default function ContactSection() {
               marginBottom: '8px',
             }}
           >
-            Need guidance on where to start? Our team is here to assist you.
+            Need guidance on where to start, our team is here to assist you.
           </p>
           <p 
             style={{

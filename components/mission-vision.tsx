@@ -44,7 +44,7 @@ export default function MissionVision() {
                 marginBottom: '32px'
               }}
             >
-              "To simplify and streamline global sourcing for Australian businesses, delivering reliable, ethical, and efficient supply solutions that bring great ideas to life."
+              To simplify global sourcing for Australian businesses by delivering transparent processes, ethical partnerships, and innovative solutions that ensure reliability, quality, and long-term value.
             </p>
 
             {/* Avatar Section */}
@@ -52,7 +52,7 @@ export default function MissionVision() {
               {/* Avatar */}
               <img 
                 src="/professional-person-working-at-desk.jpg"
-                alt="SK - CEO"
+                alt="Subarna K - Co-founder"
                 style={{
                   width: '48px',
                   height: '48px',
@@ -74,7 +74,7 @@ export default function MissionVision() {
                     margin: 0
                   }}
                 >
-                  SK
+                  Subarna K
                 </p>
                 <p 
                   style={{
@@ -86,7 +86,7 @@ export default function MissionVision() {
                     margin: 0
                   }}
                 >
-                  CEO, Sourcify
+                  Co-founder
                 </p>
               </div>
 
@@ -146,15 +146,15 @@ export default function MissionVision() {
                 marginBottom: '32px'
               }}
             >
-              "To simplify and streamline global sourcing for Australian businesses, delivering reliable, ethical, and efficient supply solutions that bring great ideas to life."
-              </p>
+              To empower Australian businesses with a trusted, transparent, and innovative sourcing ecosystem built on sustainable global connections.
+            </p>
 
             {/* Avatar Section */}
             <div className="flex items-center" style={{ gap: '16px' }}>
               {/* Avatar */}
               <img 
                 src="/professional-person-working-at-desk.jpg"
-                alt="Suman Regmi - Director"
+                alt="Co-founder"
                 style={{
                   width: '48px',
                   height: '48px',
@@ -176,7 +176,7 @@ export default function MissionVision() {
                     margin: 0
                   }}
                 >
-                  Suman Regmi
+                  FirstName Last Name
                 </p>
                 <p 
                   style={{
@@ -188,7 +188,7 @@ export default function MissionVision() {
                     margin: 0
                   }}
                 >
-                  Director, Sourcify
+                  Co-founder
                 </p>
               </div>
 

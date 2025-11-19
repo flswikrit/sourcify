@@ -55,7 +55,7 @@ export default function AboutSourcify() {
               Connecting Talent with Opportunities
             </h2>
 
-            {/* Body Text - 3 Paragraphs */}
+            {/* Body Text - 2 Paragraphs */}
             <div className="flex flex-col" style={{ marginTop: '24px', gap: '24px' }}>
               <p 
                 className="w-full text-left"
@@ -67,7 +67,7 @@ export default function AboutSourcify() {
                   color: '#000000'
                 }}
               >
-                At Sourcify, we proudly connect talented professionals with leading Australian employers, creating pathways to fulfilling and impactful careers. Headquartered in Sydney Australia, we support both local and international candidates in navigating the job market with confidence and clarity. Our mission is to align the right people with the right opportunities, creating a pathway for right working visas or a migration plan as necessary ensuring a smooth and successful placement experience for all.
+                At Sourcify, we proudly connect talented professionals with leading Australian employers, creating pathways to fulfilling and impactful careers. Headquartered in Sydney Australia, we support both local and international candidates in navigating the job market with confidence and clarity. Our mission is to align the right people with the right opportunities, creating a pathway for right working visa's or a migration plan as necessary ensuring a smooth and successful placement experience for all.
               </p>
               <p 
                 className="w-full text-left"
@@ -79,19 +79,7 @@ export default function AboutSourcify() {
                   color: '#000000'
                 }}
               >
-                For international applicants, while our core expertise is in connecting you with Employers here in Australia who require qualified talent, we work closely with trusted migration specialists to guide you through the visa process. This collaborative approach ensures a streamlined, stress-free relocation journey—so you can focus on what matters most: building your future in Australia.
-              </p>
-              <p 
-                className="w-full text-left"
-                style={{
-                  fontFamily: 'Roboto, sans-serif',
-                  fontSize: '18px',
-                  fontWeight: 400,
-                  lineHeight: 1.5,
-                  color: '#000000'
-                }}
-              >
-                We understand that finding the right opportunity is just the beginning. Our comprehensive support extends beyond placement, offering ongoing guidance and resources to help you succeed in your new role and integrate seamlessly into the Australian workforce.
+                For international applicants, while our core expertise is in connecting you with Employers here in Australia who require qualified talent, we work closely with trusted migration specialists to guide you through the visa process. This collaborative approach ensures a streamlined, stress-free relocation journey, so you can focus on what matters most: building your future in Australia.
               </p>
             </div>
 
@@ -113,7 +101,7 @@ export default function AboutSourcify() {
                   lineHeight: 1.5
                 }}
               >
-                Know Us More
+                Know More
                 <ArrowUpRight size={20} />
               </button>
             </div>

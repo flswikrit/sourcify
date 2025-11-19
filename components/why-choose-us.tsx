@@ -93,7 +93,7 @@ export default function WhyChooseUs() {
                 color: '#0f1115',
               }}
             >
-              "We specialize in bridging the gap between global talent and opportunity by connecting skilled candidates with forward thinking employers. Through tailored recruitment and seamless migration support, we empower businesses to grow and individuals to thrive – across borders and beyond expectations."
+              We specialize in bridging the gap between global talent and opportunity by connecting skilled candidates with forward thinking employers. Through tailored recruitment and seamless migration support, we empower businesses to grow and individuals to thrive – across borders and beyond expectations.
             </p>
             
             {/* Statistics - Side by Side */}

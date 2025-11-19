@@ -8,27 +8,27 @@ export default function Services() {
     {
       number: '01',
       title: 'On-demand talent sourcing',
-      description: 'Creating a solid business plan is crucial for any business looking to succeed. At Sourcify, we help you craft detailed and tailored business plans that align with your goals and meet regulatory requirements.'
+      description: 'Sourcify delivers high-quality candidates exactly when your business needs them. Our rapid sourcing model provides reliable, short notice staffing solutions, ensuring uninterrupted operations and access to skilled professionals across Australia.'
     },
     {
       number: '02',
       title: 'Niche Sector Sourcing',
-      description: 'Creating a solid business plan is crucial for any business looking to succeed. At Sourcify, we help you craft detailed and tailored business plans that align with your goals and meet regulatory requirements.'
+      description: 'We specialize in recruiting talent for hard-to-fill, industry-specific roles. Our targeted approach connects employers with highly skilled candidates who match specialised sector requirements, improving recruitment outcomes and long-term workforce stability.'
     },
     {
       number: '03',
       title: 'Labour Market Testing (LMT)',
-      description: 'Creating a solid business plan is crucial for any business looking to succeed. At Sourcify, we help you craft detailed and tailored business plans that align with your goals and meet regulatory requirements.'
+      description: 'We handle complete Labour Market Testing with accuracy and compliance. Sourcify ensures every step from job advertising to documentation meets Australian requirements, helping employers justify overseas hiring with confidence and efficiency.'
     },
     {
       number: '04',
       title: 'Corporate Visa Compliance Solutions',
-      description: 'Creating a solid business plan is crucial for any business looking to succeed. At Sourcify, we help you craft detailed and tailored business plans that align with your goals and meet regulatory requirements.'
+      description: 'We support businesses with structured visa compliance solutions. Working alongside migration specialists, we help employers meet sponsorship obligations, minimize risk, and maintain a compliant, well-managed international workforce.'
     },
     {
       number: '05',
       title: 'Education Advice',
-      description: 'Creating a solid business plan is crucial for any business looking to succeed. At Sourcify, we help you craft detailed and tailored business plans that align with your goals and meet regulatory requirements.'
+      description: 'Sourcify provides personalized education guidance for students and professionals exploring Australian study pathways. We recommend suitable courses, institutions, and career-aligned options to support academic success and future job opportunities.'
     }
   ]
 
@@ -171,6 +171,7 @@ export default function Services() {
                   fontWeight: 400,
                   lineHeight: '1.5',
                   width: '100%',
+                  flex: 1,
                 }}
               >
                 {services[0].description}
@@ -197,50 +198,49 @@ export default function Services() {
             </div>
             
             <div 
-              className="service-card flex flex-col rounded-[10px] cursor-pointer justify-between"
+              className="service-card flex flex-col rounded-[10px] cursor-pointer"
               style={{
                 padding: '32px',
                 gap: '32px',
               }}
             >
-              <div>
-                <div 
-                  className="card-number"
-                  style={{
-                    fontFamily: 'Roboto, sans-serif',
-                    fontSize: '72px',
-                    fontWeight: 400,
-                    lineHeight: '1.5',
-                    whiteSpace: 'nowrap',
-                  }}
-                >
-                  02.
-                </div>
-                <h3 
-                  className="card-title"
-                  style={{
-                    fontFamily: 'Roboto, sans-serif',
-                    fontSize: '28px',
-                    fontWeight: 700,
-                    lineHeight: '1.2',
-                    width: '100%',
-                  }}
-                >
-                  {services[1].title}
-                </h3>
-                <p 
-                  className="card-description"
-                  style={{
-                    fontFamily: 'Roboto, sans-serif',
-                    fontSize: '18px',
-                    fontWeight: 400,
-                    lineHeight: '1.5',
-                    width: '100%',
-                  }}
-                >
-                  {services[1].description}
-                </p>
+              <div 
+                className="card-number"
+                style={{
+                  fontFamily: 'Roboto, sans-serif',
+                  fontSize: '72px',
+                  fontWeight: 400,
+                  lineHeight: '1.5',
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                02.
               </div>
+              <h3 
+                className="card-title"
+                style={{
+                  fontFamily: 'Roboto, sans-serif',
+                  fontSize: '28px',
+                  fontWeight: 700,
+                  lineHeight: '1.2',
+                  width: '100%',
+                }}
+              >
+                {services[1].title}
+              </h3>
+              <p 
+                className="card-description"
+                style={{
+                  fontFamily: 'Roboto, sans-serif',
+                  fontSize: '18px',
+                  fontWeight: 400,
+                  lineHeight: '1.5',
+                  width: '100%',
+                  flex: 1,
+                }}
+              >
+                {services[1].description}
+              </p>
               <Link 
                 href="/services" 
                 className="card-link flex items-center"
@@ -302,6 +302,7 @@ export default function Services() {
                   fontWeight: 400,
                   lineHeight: '1.5',
                   width: '100%',
+                  flex: 1,
                 }}
               >
                 {services[2].description}
@@ -366,6 +367,7 @@ export default function Services() {
                   fontWeight: 400,
                   lineHeight: '1.5',
                   width: '100%',
+                  flex: 1,
                 }}
               >
                 {services[3].description}
@@ -431,6 +433,7 @@ export default function Services() {
                   fontWeight: 400,
                   lineHeight: '1.5',
                   width: '100%',
+                  flex: 1,
                 }}
               >
                 {services[4].description}

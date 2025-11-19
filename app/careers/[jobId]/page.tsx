@@ -29,28 +29,52 @@ const jobDetails: Record<string, JobDetail> = {
     id: 'pharmacist-1',
     title: 'Pharmacist',
     department: 'Healthcare',
-    shortDescription: 'Work closely with the managing pharmacist and benefit from the support of our experienced pharmacy team. Assist in developing our offer of health services and programs.',
+    shortDescription: '',
+    dateOpened: '22/09/2025',
+    jobType: 'Full-time',
+    industry: 'Healthcare',
+    workExperience: 'Fresher',
+    salary: '75000 - 85000',
+    city: 'Sydney',
+    province: 'VIC',
+    country: 'Australia',
+    postalCode: '2000',
+    description: 'Unleashing the world\'s potential, one hire at a time.',
+    responsibilities: [],
+    whyChoose: [],
+  },
+  'panelbeater-1': {
+    id: 'panelbeater-1',
+    title: 'Panel Beater',
+    department: 'Automotive',
+    shortDescription: '',
     dateOpened: '22/09/2025',
     jobType: 'Full-time',
     industry: 'Automotive',
-    workExperience: '9844600005858',
-    salary: '75000 - 85000',
-    city: 'Australia',
-    province: 'New South Wales',
+    workExperience: '1 Year',
+    salary: '65000 - 75000',
+    city: 'Melbourne',
+    province: 'VIC',
     country: 'Australia',
     postalCode: '2000',
-    description: 'Our Labour Market Testing Services provides comprehensive talent solutions across Australia. We work with leading employers to identify, assess, and place qualified professionals.',
+    description: 'Unleashing the world\'s potential, one hire at a time.\n\nOur Client are seeking experienced Panel Beaters to join our dynamic team. The role involves carrying out a wide range of vehicle body repairs, from minor dents to major structural work, ensuring high-quality standards of finish and safety.',
     responsibilities: [
-      'Customised LMT Strategies: Tailored testing plans designed to align with your specific recruitment needs and industry requirements.',
-      'Market Analysis: In-depth analysis of the local labour market to identify qualified candidates and assess talent availability.',
-      'Regulatory Compliance: Ensuring that all testing procedures comply with relevant employment laws and immigration requirements.',
-      'Reporting and Documentation: Providing detailed reports and documentation to support your LMT process and demonstrate compliance.',
+      'Remove damaged panels, parts, upholstery, and accessories to gain access for repair.',
+      'Repair dents by hammering, straightening, filing, grinding, and sanding surfaces.',
+      'Replace badly damaged sections with new or second-hand panels.',
+      'Cut and join replacement sections using welding equipment.',
+      'Fit repaired or replacement panels and refit vehicle hardware such as locks, trims, and accessories.',
+      'Fill depressions with plastic filler to achieve smooth finishes.',
+      'Operate mechanical and hydraulic equipment to straighten vehicle frames and parts.',
+      '(Optional) Assist in constructing/restoring custom-designed, vintage, and specialty vehicles.',
+      '(Optional) Carry out spray-painting of repaired vehicles.',
     ],
     whyChoose: [
-      'Customised LMT Strategies: Tailored testing plans designed to align with your specific recruitment needs and industry requirements.',
-      'Market Analysis: In-depth analysis of the local labour market to identify qualified candidates and assess talent availability.',
-      'Regulatory Compliance: Ensuring that all testing procedures comply with relevant employment laws and immigration requirements.',
-      'Reporting and Documentation: Providing detailed reports and documentation to support your LMT process and demonstrate compliance.',
+      'Trade qualification in Automotive Body Repair/Panel Beating (or equivalent experience).',
+      'Minimum 1 year relevant experience (3 years for candidates requiring skills assessments for visa sponsorship).',
+      'Proficiency in using repair tools, welding, and hydraulic equipment.',
+      'Strong attention to detail and commitment to quality workmanship.',
+      'Ability to work independently and as part of a team.',
     ],
   },
 };
@@ -104,20 +128,8 @@ export default function JobDetailPage({ params }: { params: { jobId: string } })
               <h3 className="font-bold text-lg mb-6">Location Information</h3>
               <div className="space-y-4 text-sm">
                 <div>
-                  <p className="text-gray-600 font-medium">City</p>
-                  <p className="text-gray-900">{job.city}</p>
-                </div>
-                <div>
-                  <p className="text-gray-600 font-medium">Province</p>
+                  <p className="text-gray-600 font-medium">Location</p>
                   <p className="text-gray-900">{job.province}</p>
-                </div>
-                <div>
-                  <p className="text-gray-600 font-medium">Country</p>
-                  <p className="text-gray-900">{job.country}</p>
-                </div>
-                <div>
-                  <p className="text-gray-600 font-medium">Postal Code</p>
-                  <p className="text-gray-900">{job.postalCode}</p>
                 </div>
               </div>
             </div>
@@ -125,20 +137,24 @@ export default function JobDetailPage({ params }: { params: { jobId: string } })
 
           {/* Main Content */}
           <div className="lg:col-span-3 space-y-12">
+            {/* About Us */}
+            <section>
+              <h2 className="text-3xl font-bold mb-6 text-gray-900">About Us</h2>
+              <p className="text-gray-700 leading-relaxed mb-6">
+                {job.description.split('\n\n')[0]}
+              </p>
+            </section>
+
+            <hr />
+
             {/* Job Description */}
             <section>
-              <h2 className="text-3xl font-bold mb-6 text-gray-900">Our {job.department} Services</h2>
+              <h2 className="text-3xl font-bold mb-6 text-gray-900">Job Description</h2>
               <div className="flex gap-8">
                 <div className="flex-1">
-                  <p className="text-gray-700 leading-relaxed mb-6">{job.description}</p>
-                  <div className="space-y-3">
-                    {job.responsibilities.map((resp, idx) => (
-                      <div key={idx} className="flex gap-3">
-                        <span className="text-blue-600 font-bold mt-1">•</span>
-                        <p className="text-gray-700">{resp}</p>
-                      </div>
-                    ))}
-                  </div>
+                  <p className="text-gray-700 leading-relaxed mb-6">
+                    {job.description.split('\n\n').slice(1).join('\n\n')}
+                  </p>
                 </div>
                 <div className="hidden md:block flex-1">
                   <img
@@ -152,29 +168,48 @@ export default function JobDetailPage({ params }: { params: { jobId: string } })
 
             <hr />
 
-            {/* Why Choose Section */}
-            <section>
-              <h2 className="text-3xl font-bold mb-6 text-gray-900">Why Choose {job.department}?</h2>
-              <div className="flex gap-8 flex-col-reverse md:flex-row">
-                <div className="flex-1">
-                  <img
-                    src="/professional-person-working-at-desk-with-headphone.jpg"
-                    alt="Professional at work"
-                    className="w-full rounded-lg"
-                  />
+            {/* Key Responsibilities */}
+            {job.responsibilities.length > 0 && (
+              <section>
+                <h2 className="text-3xl font-bold mb-6 text-gray-900">Key Responsibilities</h2>
+                <div className="space-y-3">
+                  {job.responsibilities.map((resp, idx) => (
+                    <div key={idx} className="flex gap-3">
+                      <span className="text-blue-600 font-bold mt-1">•</span>
+                      <p className="text-gray-700">{resp}</p>
+                    </div>
+                  ))}
                 </div>
-                <div className="flex-1">
-                  <div className="space-y-3">
-                    {job.whyChoose.map((reason, idx) => (
-                      <div key={idx} className="flex gap-3">
-                        <span className="text-blue-600 font-bold mt-1">•</span>
-                        <p className="text-gray-700">{reason}</p>
-                      </div>
-                    ))}
+              </section>
+            )}
+
+            {job.responsibilities.length > 0 && <hr />}
+
+            {/* Requirements */}
+            {job.whyChoose.length > 0 && (
+              <section>
+                <h2 className="text-3xl font-bold mb-6 text-gray-900">Requirements</h2>
+                <div className="flex gap-8 flex-col-reverse md:flex-row">
+                  <div className="flex-1">
+                    <img
+                      src="/professional-person-working-at-desk-with-headphone.jpg"
+                      alt="Professional at work"
+                      className="w-full rounded-lg"
+                    />
+                  </div>
+                  <div className="flex-1">
+                    <div className="space-y-3">
+                      {job.whyChoose.map((reason, idx) => (
+                        <div key={idx} className="flex gap-3">
+                          <span className="text-blue-600 font-bold mt-1">•</span>
+                          <p className="text-gray-700">{reason}</p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 </div>
-              </div>
-            </section>
+              </section>
+            )}
           </div>
         </div>
       </div>

@@ -68,7 +68,7 @@ export default function AboutHero() {
               textAlign: 'center'
             }}
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.
+            Empowering your career journey by bridging skilled talent with leading organizations, ensuring you secure roles that match your strengths and long-term ambitions.
           </p>
         </div>
       </div>
